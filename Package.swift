@@ -15,8 +15,8 @@ let package = Package(
     targets: [
             .binaryTarget(
                 name: "LibXray",
-                url:"https://github.com/prepodobnyi/LibXray/releases/download/26.3.53/LibXray.xcframework.zip",
-                checksum:"cf4febdcf80e11ad635a8d8f4ddcb0475ed8c851c775f87045076524097bca66"
+                url:"https://github.com/prepodobnyi/LibXray/releases/download/26.3.54/LibXray.xcframework.zip",
+                checksum:"9ab87bf719666264a90b4c80694a77705d258c0cc1889f4cad3658b200fc94e5"
             )
         ]
 )
